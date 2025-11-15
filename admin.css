@@ -1,0 +1,61 @@
+.div1{
+    margin-top: 8%;
+    margin-left: 10%;
+    width: 300px;
+    height: 150px;
+    background-image: url("images/icons8_bell_64.png");
+    background-size: 70%;
+    background-repeat: no-repeat;
+}
+.div2{
+    position: absolute;
+    margin-top: -16%;
+    margin-left: 40%;
+    width: 300px;
+    height: 150px;
+    background-image: url("images/icons8_open_envelope_64.png");
+    background-size: 45%;
+    background-repeat: no-repeat;
+}
+.div3{
+    position: absolute;
+    margin-top: -16%;
+    margin-left: 70%;
+    width: 300px;
+    height: 150px;
+    background-image: url("images/icons8_bell_64.png");
+    background-size: 55%;
+    background-repeat: no-repeat;
+}
+.h1{
+    color: #00ffff;
+    margin-top: 50px;
+}
+.h2{
+    position: absolute;
+    color: #00ffff;
+    margin-top: -45px;
+    margin-left: 542px;
+}
+.h3{
+    position: absolute;
+    color: #00ffff;
+    margin-top: -45px;
+    margin-left: 965px;
+}
+.body{
+    background-color: #333333;
+    background-image: url("images/dark-cars-audi-r8-headlights-2013-1600x1200-wallpaper.jpg");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+.logo{
+    height: 60px;
+    width: 80px;
+}
+
+.topic{
+    margin-top: -60px;
+    margin-left: 37%;
+    color: #00ff33;
+}

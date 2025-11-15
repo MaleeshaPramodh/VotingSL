@@ -1,0 +1,78 @@
+.body{
+    padding: 0;
+    margin: 0;
+    background-color: #333333;
+}
+.div{
+    margin-top: 0px;
+    height: 100px;
+    width: 100%;
+    background-color: none;
+    font-family: 'Nunito', sans-serif;
+}
+.col1{
+    width: 5%;
+}
+.div-logo{
+    background-image: url("images/ebdb6c1064154d168c7978410fd4f122.png");
+    width: 100%;
+    height: 80px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.div-logo:hover{
+    animation-name: a1;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+} 
+@keyframes a1{
+    0%{
+            animation-play-state: running;
+        
+    }
+
+    100%{
+
+            animation-play-state: running;
+    }
+}
+.col2{
+    width: 45%;
+    color: #ffffff;
+    margin-right: 30%;
+}
+.col3{
+    width: 15%;
+    color: #ffffff;
+    margin-right: 70%;
+}
+s1{
+    color: #0000ff;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family:"century gothic";
+}
+.s1:hover{
+    color: #00ffff;
+    cursor: pointer;
+}
+.galery{
+    text-decoration: none;
+    color: #ffffff;
+}
+.schedule{
+    text-decoration: none;
+    color: #ffffff;
+}
+.whatwedo{
+    text-decoration: none;
+    color: #ffffff;
+}
+.contactus{
+    text-decoration: none;
+    color: #ffffff;
+}
